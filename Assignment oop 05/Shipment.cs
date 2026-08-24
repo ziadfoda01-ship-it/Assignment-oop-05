@@ -49,14 +49,14 @@
 //        public static int GetTotalShipmentCreated()
 //        {  return TotalShipmentsCreated; }
 //         static Shipment()
-            
+
 //        {
 //            Console.WriteLine("Shipment System Initialized");
 //        }
 //        public Shipment ShallowCaping()
 //        {
 //            return (Shipment)MemberwiseClone();
-                
+
 //        }
 //        public Shipment DeepCaping()
 //        {
